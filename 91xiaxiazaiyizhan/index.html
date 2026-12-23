@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91下下载_91下官方下载入口_91下资源下载指南</title>
+<meta name="description" content="91下下载官方网站，提供91下官方下载入口、全平台客户端资源、版本更新与安全下载指南，帮助用户快速了解91下下载流程与使用步骤。">
+<meta name="keywords" content="91下下载,91下官方下载,91下资源下载,91下下载入口">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#14508a;
+  --brand-light:#e6f0ff;
+  --accent:#ff7a45;
+  --ink:#16202c;
+  --ink-2:#3d4b5c;
+  --muted:#6b7a8c;
+  --line:#dfe6ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(20,45,80,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.25rem;font-weight:800;color:var(--ink);
+  letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#35a3ff);
+  color:#fff;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;flex:0 0 auto;
+  box-shadow:0 6px 14px rgba(31,111,235,.32);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);
+}
+.nav ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:.2rem;
+}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:.2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.btn-dl{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff!important;font-weight:700;
+  padding:.55rem 1.05rem;border-radius:10px;
+  box-shadow:0 6px 16px rgba(31,111,235,.28);
+  transition:.2s;white-space:nowrap;font-size:.95rem;
+}
+.btn-dl:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#0f2740 0%,#123a63 45%,#1f6feb 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:42vw;height:42vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;padding:.28rem .78rem;border-radius:999px;
+  background:rgba(255,255,255,.16);font-size:.8rem;letter-spacing:.5px;
+  margin-bottom:1rem;border:1px solid rgba(255,255,255,.26);
+}
+.hero h1{
+  font-size:clamp(1.75rem,4vw,2.75rem);line-height:1.25;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.5px;
+}
+.hero p{color:#d9e7f8;margin:0 0 1.6rem;font-size:1.02rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid rgba(255,255,255,.5);color:#fff;font-weight:600;
+  padding:.55rem 1.05rem;border-radius:10px;background:transparent;
+  transition:.2s;font-size:.95rem;
+}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:1.4rem;
+}
+.hero-stats b{display:block;font-size:1.4rem;font-weight:800;letter-spacing:.5px}
+.hero-stats span{font-size:.82rem;color:#bcd2ea}
+.hero-visual{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-visual img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual figcaption{
+  font-size:.82rem;color:#cfe0f5;margin-top:.7rem;text-align:center;
+}
+
+/* Sections */
+.section{padding:3rem 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;
+  font-weight:800;letter-spacing:.3px;
+}
+.section-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:3px;
+  background:var(--accent);margin-top:.7rem;
+}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d8f0}
+.card:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.card h3{margin:.1rem 0 .55rem;font-size:1.06rem;font-weight:700}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.16rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+.card-meta{display:flex;gap:.9rem;align-items:center;margin-top:1rem;font-size:.82rem;color:var(--muted)}
+.icon-badge{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-light),#d3e6ff);
+  color:var(--brand-dark);font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:.22s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.75rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Filter / search */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.6rem .9rem;
+  border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fbfdff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;
+}
+
+/* Article list */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;transition:.22s;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article h3{margin:0 0 .5rem;font-size:1.05rem;line-height:1.5}
+.article p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem}
+.article-foot{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--muted)}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.32rem .7rem;font-size:.82rem;color:var(--ink-2);transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.act-row{display:flex;gap:.45rem;flex-wrap:wrap}
+
+/* Features split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.1rem 0 0}
+.feature-list li{
+  position:relative;padding-left:1.7rem;margin-bottom:.75rem;
+  color:var(--ink-2);font-size:.95rem;
+}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7fbff}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:.2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#123a63,#1f6feb);
+  color:#fff;border-radius:18px;padding:2.4rem 1.6rem;text-align:center;
+  margin:0 auto;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:#d4e4f7;margin:0 auto 1.5rem;max-width:52ch}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:#16202c;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:100;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,111,235,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Footer */
+.site-footer{background:#0f2237;color:#c3d5e8;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;font-weight:700}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a{color:#9fb9d4}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#9fb9d4;margin:.4rem 0 0}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#7f9ab8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{max-width:520px}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;
+    box-shadow:0 12px 24px rgba(20,45,80,.10);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:0 4%}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .btn-dl{display:none}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .hero{padding:2.4rem 0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.2rem 0}
+  .cta{padding:1.9rem 1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://91xiazai.example.com/#website",
+      "name":"91下下载",
+      "url":"https://91xiazai.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"91下下载官方网站，提供91下官方下载入口、全平台客户端资源与安全下载指南。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://91xiazai.example.com/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://91xiazai.example.com/#org",
+      "name":"91下下载",
+      "url":"https://91xiazai.example.com/",
+      "logo":"https://91xiazai.example.com/img/logo.png",
+      "description":"91下下载专注提供稳定、安全、快速的资源下载与版本管理服务。",
+      "foundingDate":"2019-05-18",
+      "areaServed":"CN"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91下下载首页">
+      <span class="logo-mark">91</span>91下下载
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#features">核心特性</a></li>
+        <li><a href="#steps">下载步骤</a></li>
+        <li><a href="#resources">资源库</a></li>
+        <li><a href="#news">下载资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="btn-dl" href="#steps">获取下载入口</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方直达 · 安全校验 · 全平台适配</span>
+        <h1>91下下载：一站式资源下载与版本管理入口</h1>
+        <p>91下下载聚合了多平台客户端、工具组件与资源包，提供官方下载入口、完整性校验与版本更新记录，让每一次下载都清晰可查、安心可用。</p>
+        <div class="hero-actions">
+          <a class="btn-dl" href="#steps">查看下载步骤</a>
+          <a class="btn-ghost" href="#resources">浏览资源库 →</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1.2 亿+</b><span>累计下载次数</span></div>
+          <div><b>98.6%</b><span>下载成功率</span></div>
+          <div><b>7×24h</b><span>稳定分发服务</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="用户在电脑前查看91下下载入口与客户端安装界面" loading="eager" width="900" height="675">
+        <figcaption>91下下载客户端安装与版本校验界面示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>平台概览：为什么选择 91下下载</h2>
+        <p>91下下载围绕“找得到、下得稳、装得上”三件事设计。平台对每一个资源条目建立独立档案，记录版本号、文件体积、适配系统与校验信息，用户无需反复搜索即可完成下载与安装。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">源</span>
+          <h3>官方直达入口</h3>
+          <p>91下官方下载地址统一收敛，避免用户在多个来源之间来回跳转。页面提供清晰的分平台入口与版本说明，点击即可进入对应下载流程。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">验</span>
+          <h3>完整性校验机制</h3>
+          <p>每个资源包均附带文件校验值与发布时间，下载完成后可快速比对，降低因网络中断导致的残缺文件风险，保障91下资源下载的质量。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">速</span>
+          <h3>多节点稳定分发</h3>
+          <p>下载节点覆盖全国主要网络，支持断点续传与智能切换。在高并发时段，系统会自动为速度较慢的用户分配备用线路。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">档</span>
+          <h3>版本档案可追溯</h3>
+          <p>历史版本全部保留在版本档案中，更新日志逐条说明改动范围，便于用户判断是否升级，也方便团队环境统一版本。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">适</span>
+          <h3>多端适配一致体验</h3>
+          <p>桌面端、移动端与网页端保持一致的入口结构和说明口径，用户在任意设备访问都能快速定位91下下载入口与操作指引。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">助</span>
+          <h3>下载问题快速响应</h3>
+          <p>针对下载中断、安装失败、系统提示不兼容等常见情形，平台整理了对应的排查路径，帮助用户在几分钟内定位原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>核心特性：让下载流程更可控</h2>
+        <p>91下下载在资源组织、下载过程和后续使用三个阶段都提供了辅助能力，既服务于个人用户，也兼顾多设备与团队场景。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>结构化资源条目</h3>
+          <p>每个资源条目由名称、类别、版本、体积、校验值与更新时间构成，字段统一、描述克制。用户可以通过搜索或标签筛选，快速缩小范围，找到目标资源包。</p>
+          <ul class="feature-list">
+            <li>分类标签清晰，避免同类资源互相混淆</li>
+            <li>版本号与发布日期并列展示，升级决策有依据</li>
+            <li>文件体积与校验值公开，便于提前评估与验证</li>
+            <li>下载说明与系统要求独立呈现，减少理解偏差</li>
+            <li>历史条目可回溯，方便对比不同版本差异</li>
+          </ul>
+          <div class="hero-actions" style="margin-top:1.3rem">
+            <a class="btn-dl" href="#resources">前往资源库筛选</a>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1100&q=70" alt="开发团队在显示器前核对91下下载资源的版本与校验信息" loading="lazy" width="1100" height="756">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>下载步骤：四步完成 91下下载</h2>
+        <p>无论使用哪种设备，91下下载的操作路径基本一致：确认系统版本、选择适配资源、启动下载、完成校验与安装。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认设备与系统</h3>
+          <p>先查看操作系统类型与版本号，记录处理器架构信息，这是判断资源是否适配的第一步。</p>
+        </article>
+        <article class="step">
+          <h3>选择对应资源包</h3>
+          <p>在资源库中按设备类型筛选，打开资源详情页，核对版本号、体积与说明，确认无误后再下载。</p>
+        </article>
+        <article class="step">
+          <h3>发起下载并等待完成</h3>
+          <p>点击下载按钮后保持网络稳定，若出现中断可直接续传，无需重新开始整个文件传输。</p>
+        </article>
+        <article class="step">
+          <h3>校验文件并安装</h3>
+          <p>下载完成后核对文件校验值，通过后按提示完成安装，首次启动建议查看版本说明。</p>
+        </article>
+      </div>
+      <p style="color:var(--muted);font-size:.9rem;margin-top:1.4rem">提示：安装前请确认设备剩余空间充足，安装过程中避免强制关闭窗口，以免留下不完整的临时文件。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="resources">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>资源库：按类别与关键词筛选</h2>
+        <p>资源库提供真实的前端筛选功能，输入关键词或点击标签即可即时过滤条目，并在无匹配结果时给出明确提示。</p>
+      </div>
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="输入资源名称或关键词，例如：客户端、组件、移动端" aria-label="搜索91下下载资源">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="客户端" aria-pressed="false">客户端</button>
+        <button class="chip" data-filter="组件" aria-pressed="false">组件</button>
+        <button class="chip" data-filter="移动端" aria-pressed="false">移动端</button>
+        <button class="chip" data-filter="更新包" aria-pressed="false">更新包</button>
+      </div>
+      <div class="grid-2" id="resourceGrid">
+        <article class="card resource-item" data-cat="客户端" data-keywords="桌面 客户端 下载 安装 官方">
+          <span class="tag">客户端</span>
+          <h3>桌面端主程序 v5.8.2</h3>
+          <p>面向桌面系统的完整安装包，包含主程序与运行依赖，适用于常规办公与家用设备，安装后即可访问全部资源入口。</p>
+          <div class="card-meta"><span>Windows / macOS</span><span>约 86 MB</span><span>2026-11-28</span></div>
+        </article>
+        <article class="card resource-item" data-cat="移动端" data-keywords="安卓 苹果 移动 客户端 手机">
+          <span class="tag">移动端</span>
+          <h3>移动端轻量包 v3.4.0</h3>
+          <p>针对移动设备优化的轻量版本，占用空间更小，启动速度更快，适合在通勤与外出场景下快速完成资源下载。</p>
+          <div class="card-meta"><span>Android / iOS</span><span>约 32 MB</span><span>2026-11-20</span></div>
+        </article>
+        <article class="card resource-item" data-cat="组件" data-keywords="组件 解码 传输 加速 模块">
+          <span class="tag">组件</span>
+          <h3>传输加速组件 v2.1.6</h3>
+          <p>可选安装的传输模块，启用后可提升大文件下载的连续性，减少网络波动带来的重传次数。</p>
+          <div class="card-meta"><span>通用</span><span>约 12 MB</span><span>2026-11-12</span></div>
+        </article>
+        <article class="card resource-item" data-cat="更新包" data-keywords="更新 补丁 升级 增量 修复">
+          <span class="tag">更新包</span>
+          <h3>增量更新包 5.8.1→5.8.2</h3>
+          <p>只包含版本差异内容的增量补丁，体积远小于完整安装包，适合已安装旧版本的用户快速升级。</p>
+          <div class="card-meta"><span>通用</span><span>约 18 MB</span><span>2026-11-28</span></div>
+        </article>
+        <article class="card resource-item" data-cat="组件" data-keywords="校验 工具 完整性 哈希 检测">
+          <span class="tag">组件</span>
+          <h3>文件校验小工具 v1.3</h3>
+          <p>用于比对下载文件的校验值，支持常见哈希算法，帮助用户确认资源包在传输过程中未被损坏。</p>
+          <div class="card-meta"><span>Windows</span><span>约 6 MB</span><span>2026-10-30</span></div>
+        </article>
+        <article class="card resource-item" data-cat="客户端" data-keywords="网页端 浏览器 在线 入口 免安装">
+          <span class="tag">客户端</span>
+          <h3>网页端快速入口</h3>
+          <p>无需安装即可使用的浏览器入口，适合临时设备或公共电脑场景，登录后可同步下载记录与收藏清单。</p>
+          <div class="card-meta"><span>浏览器</span><span>免安装</span><span>2026-11-05</span></div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的资源，请尝试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>下载资讯与使用点评</h2>
+        <p>以下内容围绕版本更新、下载体验与使用细节展开，帮助用户了解91下下载的近期动态。</p>
+      </div>
+      <div class="grid-2" id="newsList">
+        <article class="article">
+          <h3>版本更新：5.8.2 改善大文件续传稳定性</h3>
+          <p>本次更新重点优化了断点续传的判定逻辑，在网络短暂中断后能够更准确地恢复传输位置，减少重复下载。同时调整了安装向导的提示文案，使系统要求说明更加直观。</p>
+          <div class="article-foot">
+            <span>2026-11-28 · 更新日志</span>
+            <div class="act-row">
+              <button class="act like-btn" data-count="128" aria-pressed="false">👍 有用 128</button>
+              <button class="act fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <h3>使用点评：入口结构清晰，适合新手</h3>
+          <p>从实际使用体验来看，91下下载入口的层级安排较为克制，首页直达下载步骤，资源库支持按类别筛选，新用户不必反复搜索说明文档，即可完成基本流程。</p>
+          <div class="article-foot">
+            <span>2026-11-21 · 体验点评</span>
+            <div class="act-row">
+              <button class="act like-btn" data-count="96" aria-pressed="false">👍 有用 96</button>
+              <button class="act fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <h3>移动端优化：轻量包体积再降一成</h3>
+          <p>移动端轻量包通过精简非必要资源，将安装体积进一步压缩，同时保留核心下载与校验功能，适合存储空间有限的手机设备使用。</p>
+          <div class="article-foot">
+            <span>2026-11-20 · 移动端</span>
+            <div class="act-row">
+              <button class="act like-btn" data-count="74" aria-pressed="false">👍 有用 74</button>
+              <button class="act fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <h3>安全提示：下载后请先核对校验值</h3>
+          <p>建议用户养成下载后校验的习惯，尤其是从第三方渠道获取的资源文件。校验值可在资源详情页查看，与文件实际值一致后再进行安装。</p>
+          <div class="article-foot">
+            <span>2026-11-02 · 安全指南</span>
+            <div class="act-row">
+              <button class="act like-btn" data-count="142" aria-pressed="false">👍 有用 142</button>
+              <button class="act fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>整理用户在91下下载过程中遇到的高频疑问，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91下下载的官方入口在哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">官方入口位于本站首页与导航栏，点击“查看下载步骤”或“获取下载入口”即可进入。请优先使用本页提供的入口，避免访问来源不明的地址。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下载中断后需要重新开始吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。91下下载支持断点续传，网络恢复后重新点击下载即可从已完成的进度继续传输，减少重复消耗流量与时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装时提示系统不兼容怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">请先确认系统版本与处理器架构是否与资源说明一致，再检查是否选择到了错误的资源包。若仍无法安装，可尝试下载通用版本或增量更新包。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断文件是否下载完整？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">资源详情页提供文件体积与校验值。下载完成后先核对体积，再使用校验工具比对哈希值，两者一致即表示文件完整可用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">历史版本是否还能获取？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">平台保留历史版本档案，可在资源库中按版本号查找。建议仅在新版本存在适配问题时回退，并留意旧版本可能缺少的安全修复。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <h2>开始你的 91下下载体验</h2>
+        <p>确认设备信息、选择适配资源、完成校验安装，三步之内即可进入91下下载的完整流程。遇到任何问题，页面内的筛选与问答区域都能提供即时帮助。</p>
+        <div class="cta-actions">
+          <a class="btn-dl" href="#steps">立即查看步骤</a>
+          <a class="btn-ghost" href="#resources">打开资源库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>91下下载</h3>
+        <p>专注资源下载入口整理、版本管理与完整性校验，为个人与团队提供清晰可靠的下载服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#features">核心特性</a></li>
+          <li><a href="#steps">下载步骤</a></li>
+          <li><a href="#resources">资源库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">下载资讯</a></li>
+          <li><a href="#steps">安装指引</a></li>
+          <li><a href="#intro">校验说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <p>站内所有资源条目均标注版本与校验信息，请从官方入口进行91下下载，避免来源不明的文件带来风险。</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 91下下载 · 保留所有权利</span>
+      <span>页面内容整理自公开版本记录，仅作下载指引与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕" : "☰";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰";
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2000);
+  }
+
+  /* 资源筛选 */
+  var searchInput = document.getElementById("searchInput");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var items = Array.prototype.slice.call(document.querySelectorAll(".resource-item"));
+  var emptyTip = document.getElementById("emptyTip");
+  var activeCat = "all";
+
+  function filterResources(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var cat = el.getAttribute("data-cat");
+      var kw = (el.getAttribute("data-keywords") || "").toLowerCase();
+      var text = (el.textContent || "").toLowerCase();
+      var catOk = (activeCat === "all") || (cat === activeCat);
+      var qOk = (q === "") || text.indexOf(q) !== -1 || kw.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      el.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? "block" : "none";
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      activeCat = chip.getAttribute("data-filter");
+      filterResources();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener("input", function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(filterResources, 120);
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener("click", function(e){
+    var target = e.target.closest("button");
+    if(!target) return;
+
+    if(target.classList.contains("like-btn")){
+      var pressed = target.getAttribute("aria-pressed") === "true";
+      var base = parseInt(target.getAttribute("data-count"), 10);
+      if(pressed){
+        target.setAttribute("aria-pressed","false");
+        target.textContent = "👍 有用 " + base;
+      }else{
+        target.setAttribute("aria-pressed","true");
+        target.textContent = "👍 已赞 " + (base + 1);
+        showToast("已记录你的反馈，感谢支持");
+      }
+      return;
+    }
+
+    if(target.classList.contains("fav-btn")){
+      var faved = target.getAttribute("aria-pressed") === "true";
+      target.setAttribute("aria-pressed", faved ? "false" : "true");
+      target.textContent = faved ? "☆ 收藏" : "★ 已收藏";
+      showToast(faved ? "已取消收藏" : "已加入收藏清单");
+      return;
+    }
+
+    if(target.classList.contains("copy-btn")){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast("链接已复制到剪贴板");
+        }, function(){
+          showToast("复制失败，请手动复制地址栏链接");
+        });
+      }else{
+        var ta = document.createElement("textarea");
+        ta.value = url;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand("copy"); showToast("链接已复制到剪贴板"); }
+        catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll(".faq-q"), function(btn){
+    btn.addEventListener("click", function(){
+      var item = btn.parentElement;
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      item.classList.toggle("open", !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 480){ toTop.classList.add("show"); }
+    else{ toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
