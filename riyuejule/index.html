@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日月俱乐部舞蹈在线看_高清教学视频_零基础舞蹈入门</title>
+<meta name="description" content="日月俱乐部舞蹈在线看，聚合高清晰度教学视频与零基础入门课程，覆盖流行舞、爵士舞、国风舞等热门舞种，随时随地跟练提升舞感。">
+<meta name="keywords" content="日月俱乐部舞蹈在线看,舞蹈在线看,舞蹈教学视频,零基础舞蹈教程,流行舞在线课程">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#5b3df5;
+  --primary-dark:#3d24c4;
+  --accent:#ff6a3d;
+  --accent-soft:#ffe9e1;
+  --ink:#1b1a2e;
+  --ink-soft:#4c4a63;
+  --muted:#7d7b94;
+  --line:#e6e4f2;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(40,25,110,.09);
+  --shadow-hover:0 18px 42px rgba(40,25,110,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0;font-weight:700}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,245,252,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#9a7bff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:800;line-height:1.1;text-align:center;
+}
+.logo-text small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.12em}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.15rem;align-items:center}
+.nav-list a{
+  display:block;padding:.5rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:#ecebff;color:var(--primary-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(91,61,245,.22),transparent 62%),
+    radial-gradient(700px 380px at 6% 110%,rgba(255,106,61,.20),transparent 60%),
+    linear-gradient(180deg,#fbfaff,#f1effc);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  color:var(--primary-dark);font-size:.82rem;font-weight:600;padding:.34rem .82rem;border-radius:999px;box-shadow:var(--shadow);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);margin:1rem 0 .9rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--primary);position:relative;white-space:nowrap}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.3rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:12px;padding:.72rem 1.25rem;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),#7d5cff);color:#fff;box-shadow:0 10px 24px rgba(91,61,245,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(91,61,245,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow-hover);aspect-ratio:4/3;object-fit:cover}
+.play-chip{
+  position:absolute;left:1.1rem;bottom:1.1rem;background:rgba(27,26,46,.82);color:#fff;
+  border-radius:14px;padding:.6rem .9rem;font-size:.82rem;display:flex;align-items:center;gap:.55rem;backdrop-filter:blur(6px);
+}
+.play-chip i{width:0;height:0;border-left:10px solid var(--accent);border-top:6px solid transparent;border-bottom:6px solid transparent;display:block}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin-bottom:.6rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.tagline{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.68rem .9rem .68rem 2.3rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--primary);box-shadow:0 0 0 4px rgba(91,61,245,.12);outline:none}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.15rem;line-height:1;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 8px 18px rgba(91,61,245,.28)}
+.result-count{font-size:.86rem;color:var(--muted);margin-bottom:1.1rem}
+.card.empty{text-align:center;padding:2.4rem;color:var(--muted)}
+
+/* Course grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+  box-shadow:0 4px 16px rgba(40,25,110,.05);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#d6d1ff}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--primary-dark);
+  font-size:.74rem;font-weight:700;padding:.24rem .6rem;border-radius:999px;
+}
+.duration{
+  position:absolute;right:.7rem;bottom:.7rem;background:rgba(27,26,46,.8);color:#fff;
+  font-size:.74rem;padding:.2rem .55rem;border-radius:8px;
+}
+.card-body{padding:1.05rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem}
+.card-body p{color:var(--ink-soft);font-size:.9rem;margin:0}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:var(--muted);margin-top:auto;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.85rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f4f3fd;border:1px solid var(--line);
+  border-radius:10px;padding:.36rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.act:hover{background:#e9e6ff;color:var(--primary-dark);border-color:#cfc8ff}
+.act.liked{background:#ffe9e1;border-color:#ffc3ae;color:#c9411d}
+.act.saved{background:#e6f7ef;border-color:#b6e6cf;color:#0f7a4f}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,2.3vw,1.85rem);margin-bottom:.8rem}
+.split p{color:var(--ink-soft);margin:0 0 .9rem}
+.checklist{display:grid;gap:.6rem;margin:1.1rem 0 0}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);
+  color:#c9411d;display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.15rem;
+}
+
+/* Levels */
+.levels{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.level-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.level-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.level-num{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--primary),#9a7bff);color:#fff;margin-bottom:.9rem;
+}
+.level-card h3{font-size:1.08rem;margin-bottom:.45rem}
+.level-card p{color:var(--ink-soft);font-size:.92rem;margin:0}
+.level-card ul{margin-top:.8rem;display:grid;gap:.3rem}
+.level-card li{font-size:.86rem;color:var(--muted);padding-left:.9rem;position:relative}
+.level-card li::before{content:"·";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--primary);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.92rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#2a1c7a,#5b3df5 52%,#8a63ff);
+  border-radius:24px;color:#fff;padding:2.6rem 2rem;text-align:center;box-shadow:0 22px 48px rgba(50,30,160,.28);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.6vw,2rem);margin-bottom:.7rem}
+.cta-band p{color:rgba(255,255,255,.86);max-width:60ch;margin:0 auto 1.5rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  padding:.72rem 1rem;border-radius:12px;border:0;min-width:240px;font-size:.95rem;color:var(--ink);
+}
+.cta-form .btn{background:#fff;color:var(--primary-dark)}
+.cta-form .btn:hover{background:var(--accent);color:#fff}
+
+/* Footer */
+.site-footer{background:#171531;color:#c8c5e6;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.75rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a9a5cc}
+.site-footer li{padding:.22rem 0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8f8bb5}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:#1b1a2e;color:#fff;
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;z-index:200;opacity:0;transition:.3s;box-shadow:var(--shadow-hover);
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:#fff;color:var(--primary-dark);font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary);color:#fff}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr;gap:1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{width:100%;margin-left:0}
+  .nav-collapse{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav-collapse.open{max-height:340px}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.2rem;padding:.4rem 0 .7rem}
+  .nav-list a{padding:.65rem .8rem}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{gap:1.1rem}
+  .grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.2rem;border-radius:18px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .cta-form input{min-width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="日月俱乐部舞蹈在线看 首页">
+      <span class="logo-mark">日月</span>
+      <span class="logo-text">日月俱乐部舞蹈在线看<small>DANCE ONLINE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <div class="nav-collapse" id="navCollapse">
+        <ul class="nav-list">
+          <li><a href="#courses">课程广场</a></li>
+          <li><a href="#levels">进阶路径</a></li>
+          <li><a href="#studio">舞室理念</a></li>
+          <li><a href="#news">舞讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>每日更新 · 免费试看首节</span>
+        <h1 id="heroTitle">日月俱乐部舞蹈在线看，把舞蹈教室装进你的屏幕</h1>
+        <p>日月俱乐部舞蹈在线看整合了多舞种高清教学视频，从热身、拆解、跟拍到成品舞完整呈现。无论你在家中客厅、通勤途中还是出差酒店，打开网页即可跟随专业舞者逐拍练习，让零基础学习舞蹈不再依赖固定时间与固定场地。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">进入课程广场 →</a>
+          <a class="btn btn-ghost" href="#levels">查看进阶路径</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>860+</strong><span>在线教学视频</span></div>
+          <div><strong>12</strong><span>舞种与风格</span></div>
+          <div><strong>4.9</strong><span>学员平均评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=960&q=70" alt="舞者在排练厅跟随日月俱乐部舞蹈在线看课程练习动作" loading="eager" width="960" height="720">
+        <span class="play-chip"><i></i>正在播放：流行舞基础律动</span>
+      </figure>
+    </div>
+  </section>
+
+  <section id="courses" aria-labelledby="coursesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Course Library</span>
+        <h2 id="coursesTitle">课程广场：按舞种、难度自由筛选</h2>
+        <p>这里的每一节课都为线上跟练而设计：镜面示范、背面视角、慢速口令三重呈现，让你在日月俱乐部舞蹈在线看的过程中看清每一个发力点与重心转移。使用下方搜索与标签可以快速定位适合当下状态的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <input type="search" id="courseSearch" placeholder="搜索舞种、课程名或关键词，例如 爵士 / 热身" aria-label="搜索课程">
+        </div>
+        <div class="chips" id="tagChips" role="group" aria-label="按舞种筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="流行舞">流行舞</button>
+          <button class="chip" data-tag="爵士舞">爵士舞</button>
+          <button class="chip" data-tag="国风舞">国风舞</button>
+          <button class="chip" data-tag="热身拉伸">热身拉伸</button>
+          <button class="chip" data-tag="成品舞">成品舞</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount">共 6 节课程</p>
+
+      <div class="grid" id="courseGrid">
+
+        <article class="card" data-tag="流行舞 热身拉伸" data-title="流行舞基础律动入门 零基础跟练">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?auto=format&fit=crop&w=720&q=70" alt="流行舞基础律动课程中舞者示范肩颈与胯部节奏" loading="lazy" width="720" height="450">
+            <span class="badge">零基础</span><span class="duration">18:20</span>
+          </div>
+          <div class="card-body">
+            <h3>流行舞基础律动入门</h3>
+            <p>从呼吸与重心开始，把常见的四拍律动拆成可重复练习的小节，适合第一次接触舞蹈的学员。</p>
+            <div class="card-meta"><span>流行舞</span><span>·</span><span>4.9 分</span><span>·</span><span>1.2 万人跟练</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="328">👍 点赞 <b>328</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="爵士舞" data-title="爵士舞身体控制专项训练 发力与延伸">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=720&q=70" alt="爵士舞专项训练课程展示手臂延伸与胯部控制动作" loading="lazy" width="720" height="450">
+            <span class="badge">进阶</span><span class="duration">24:05</span>
+          </div>
+          <div class="card-body">
+            <h3>爵士舞身体控制专项</h3>
+            <p>专攻肩线、胸腰与胯部的分离控制，逐一拆解延伸与顿点，帮助学员摆脱动作松散的问题。</p>
+            <div class="card-meta"><span>爵士舞</span><span>·</span><span>4.8 分</span><span>·</span><span>8600 人跟练</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="214">👍 点赞 <b>214</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="国风舞" data-title="国风舞蹈身韵入门 手位与气息">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=720&q=70" alt="国风舞蹈课程演示古典手位与呼吸配合的身韵动作" loading="lazy" width="720" height="450">
+            <span class="badge">零基础</span><span class="duration">21:40</span>
+          </div>
+          <div class="card-body">
+            <h3>国风舞蹈身韵入门</h3>
+            <p>以提沉、冲靠、含腆为线索梳理身韵基础，让动作自带流动感，适合日常气质训练。</p>
+            <div class="card-meta"><span>国风舞</span><span>·</span><span>4.9 分</span><span>·</span><span>9700 人跟练</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="402">👍 点赞 <b>402</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="热身拉伸 流行舞" data-title="十分钟全身热身 练舞前必做">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=720&q=70" alt="练舞前全身热身课程进行腿部与髋关节拉伸示范" loading="lazy" width="720" height="450">
+            <span class="badge">通用</span><span class="duration">10:12</span>
+          </div>
+          <div class="card-body">
+            <h3>练舞前十分钟全身热身</h3>
+            <p>颈、肩、髋、踝逐层激活，配合呼吸节奏提升关节活动度，降低线上跟练时的受伤概率。</p>
+            <div class="card-meta"><span>热身拉伸</span><span>·</span><span>4.7 分</span><span>·</span><span>2.4 万人跟练</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="531">👍 点赞 <b>531</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成品舞" data-title="成品舞《日光》完整版 逐句教学">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1540324155974-7523202daa3f?auto=format&fit=crop&w=720&q=70" alt="成品舞完整版教学视频中舞者排练组合队形与走位" loading="lazy" width="720" height="450">
+            <span class="badge">进阶</span><span class="duration">32:18</span>
+          </div>
+          <div class="card-body">
+            <h3>成品舞《日光》完整版</h3>
+            <p>四段式结构拆句教学，包含走位、队形变化与音乐爆发点处理，学会即可独立完成整支舞。</p>
+            <div class="card-meta"><span>成品舞</span><span>·</span><span>4.9 分</span><span>·</span><span>6800 人跟练</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="367">👍 点赞 <b>367</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="爵士舞 成品舞" data-title="爵士舞成品舞速成 三节课出片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=720&q=70" alt="爵士舞成品舞速成课程中舞者完成结尾造型定格" loading="lazy" width="720" height="450">
+            <span class="badge">速成</span><span class="duration">28:46</span>
+          </div>
+          <div class="card-body">
+            <h3>爵士舞成品舞速成</h3>
+            <p>三节课内完成一支可拍摄的短舞，重点解决卡点、造型与镜头表达，适合想要快速出作品的学员。</p>
+            <div class="card-meta"><span>爵士舞</span><span>·</span><span>4.8 分</span><span>·</span><span>1.1 万人跟练</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="289">👍 点赞 <b>289</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="whyTitle">
+    <div class="container split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=880&q=70" alt="日月俱乐部舞蹈在线看课程采用镜面与背面双视角同步示范" loading="lazy" width="880" height="600">
+      </figure>
+      <div>
+        <span class="tagline">Why Online</span>
+        <h2 id="whyTitle">为什么这么多人选择日月俱乐部舞蹈在线看</h2>
+        <p>线上学舞最怕“看不清、跟不上、练不对”。我们把这三件事拆成可执行的细节：每个动作都提供镜面视角与背面视角同步切换，关键节拍配慢速口令，动作要点以字幕标注发力部位；课程结束后还有自检清单，帮助学员对照镜子确认动作是否到位。</p>
+        <p>日月俱乐部舞蹈在线看的课程编排遵循“热身—拆解—跟练—复盘”四段节奏，单节时长控制在十到三十分钟，便于利用碎片时间完成一次有效训练。</p>
+        <ul class="checklist">
+          <li>镜面 + 背面双视角，动作方向不再混淆</li>
+          <li>口令节拍字幕化，听不清也能看清</li>
+          <li>每节课附带动作自检清单与常见错误提示</li>
+          <li>支持倍速与循环播放，难句可反复打磨</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="levels" aria-labelledby="levelsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Learning Path</span>
+        <h2 id="levelsTitle">三阶段进阶路径：从零基础到完整成品舞</h2>
+        <p>不少学员第一次使用日月俱乐部舞蹈在线看时会困惑“该从哪一节开始”。我们按照身体能力与表达需求，把学习路径划为三个阶段，每阶段都有对应的推荐课程与练习建议。</p>
+      </div>
+      <div class="levels">
+        <div class="level-card">
+          <div class="level-num">01</div>
+          <h3>建立基础感受</h3>
+          <p>目标是听懂节拍、找到重心、敢于动起来。此阶段不追求动作好看，而追求身体与音乐之间的稳定链接。</p>
+          <ul>
+            <li>每天 10 分钟律动练习</li>
+            <li>热身拉伸课程全勤</li>
+            <li>记录三拍以内的节奏跟练感受</li>
+          </ul>
+        </div>
+        <div class="level-card">
+          <div class="level-num">02</div>
+          <h3>控制与延伸</h3>
+          <p>开始处理身体各部位的分离控制，学会用呼吸带动动作，让线条具备张力与收束的层次。</p>
+          <ul>
+            <li>肩胸胯分离专项训练</li>
+            <li>慢速拆分 + 原速复现</li>
+            <li>每周一次镜前自查复盘</li>
+          </ul>
+        </div>
+        <div class="level-card">
+          <div class="level-num">03</div>
+          <h3>完整表达与出片</h3>
+          <p>进入成品舞阶段，学习走位、队形与镜头表达，把训练成果转化为可以分享的作品。</p>
+          <ul>
+            <li>成品舞逐句教学完整跟练</li>
+            <li>卡点与造型细节打磨</li>
+            <li>自拍记录并对比改进</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="studio" aria-labelledby="studioTitle">
+    <div class="container split">
+      <div>
+        <span class="tagline">Our Approach</span>
+        <h2 id="studioTitle">舞室理念：舞蹈属于每一个愿意开始的人</h2>
+        <p>日月俱乐部起源于一间四十平方米的社区排练室，最初只有一块镜子与一台老旧音响。十几年来，我们把线下课堂中反复验证过的教学方法搬到线上，形成了如今日月俱乐部舞蹈在线看的课程体系：不催促、不比较，只强调每个阶段可被感知的进步。</p>
+        <p>我们相信舞蹈是一种日常表达，而非少数人的技能。教练团队在编排线上课程时，会刻意保留练习时的呼吸声与错误示范，让屏幕另一端的学员意识到，动作不标准是学习过程的一部分。</p>
+        <p>此外，课程选曲兼顾流行度与可练性，避免只追求高难度而忽略基础动作的稳固。每季度我们会组织一次线上跟练活动，学员在同一时间打开课程页面，通过评论区同步节拍，形成独特的“云排练”体验。</p>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf?auto=format&fit=crop&w=880&q=70" alt="社区排练室中的舞蹈教练为学员示范动作要点" loading="lazy" width="880" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Latest</span>
+        <h2 id="newsTitle">舞讯动态：近期课程与活动更新</h2>
+        <p>课程内容与教学方式持续迭代，以下是近期在日月俱乐部舞蹈在线看平台上线的更新信息，帮助学员安排练习节奏。</p>
+      </div>
+      <div class="levels">
+        <article class="level-card">
+          <div class="level-num" style="background:linear-gradient(135deg,#ff6a3d,#ff9468)">新</div>
+          <h3>《日光》完整版上线</h3>
+          <p>四段式成品舞教学已全面开放，配套附赠队形走位图与节拍标注表，适合有基础的学员在两周内完成学习。</p>
+        </article>
+        <article class="level-card">
+          <div class="level-num" style="background:linear-gradient(135deg,#5b3df5,#8f74ff)">课</div>
+          <h3>国风身韵系列更新至第十二节</h3>
+          <p>新增手腕与指尖的细节处理专题，把常被忽略的小动作拆解到位，提升整支舞蹈的完整度与高级感。</p>
+        </article>
+        <article class="level-card">
+          <div class="level-num" style="background:linear-gradient(135deg,#12a06a,#3ecf8e)">活</div>
+          <h3>冬季线上跟练活动报名开启</h3>
+          <p>面向所有学员开放，连续十日在日月俱乐部舞蹈在线看完成每日打卡课程，可获赠进阶专题课回看权限。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于观看方式、学习节奏与练习环境的高频疑问，这里一次性说明清楚。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日月俱乐部舞蹈在线看需要什么设备？</button>
+          <div class="faq-a">手机、平板或电脑均可流畅观看。建议将设备置于可看到全身的位置，并把画面亮度适当调高，以便对照镜面示范确认手臂与腿部线条。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有舞蹈基础，可以直接跟练吗？</button>
+          <div class="faq-a">可以。课程广场中带有“零基础”标签的内容专门为初次学习者准备，节奏偏慢、口令清晰，建议先完成热身拉伸，再进入基础律动章节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天练习多长时间比较合适？</button>
+          <div class="faq-a">推荐每日十五到三十分钟，其中五分钟用于热身，其余时间主攻一到两个动作要点。比起单次长时间训练，连续性的短时练习更容易形成肌肉记忆。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家里空间比较小，会影响跟练效果吗？</button>
+          <div class="faq-a">大多数线上课程的动作幅度经过考量，横向一步之内即可完成。若场地有限，可以选择以手臂与胯部为主的内容，或把步伐动作替换为原地重心转移练习。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课程可以反复回看吗？</button>
+          <div class="faq-a">课程页面支持循环播放与倍速调节，难句可单独重复。建议在每节课结束后收藏课程，便于第二天复盘时快速找到。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="joinTitle">今天就开始你的第一支舞</h2>
+        <p>留下邮箱，我们会把本周精选课程与练习计划发送给你。无需复杂准备，一块镜子、一段音乐，加上日月俱乐部舞蹈在线看的教学视频，就能开始。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="ctaEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn" type="submit">获取本周课程</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>日月俱乐部舞蹈在线看</h4>
+        <p>专注线上舞蹈教学的内容平台，覆盖流行舞、爵士舞、国风舞与基础训练，让每一个愿意开始的人都能在屏幕前完成一次完整的练习。</p>
+      </div>
+      <div>
+        <h4>课程入口</h4>
+        <ul>
+          <li><a href="#courses">课程广场</a></li>
+          <li><a href="#levels">进阶路径</a></li>
+          <li><a href="#studio">舞室理念</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">课程订阅</a></li>
+          <li><a href="#news">舞讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>练习建议</h4>
+        <ul>
+          <li>每日热身不可省略</li>
+          <li>难句慢速反复练习</li>
+          <li>镜前自查记录改进</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日月俱乐部舞蹈在线看 · 保留所有权利</span>
+      <span>在线舞蹈教学 · 随时随地跟练</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navCollapse = document.getElementById('navCollapse');
+  navToggle.addEventListener('click', function(){
+    var open = navCollapse.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navCollapse.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navCollapse.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 课程筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+  var searchInput = document.getElementById('courseSearch');
+  var resultCount = document.getElementById('resultCount');
+  var activeTag = 'all';
+
+  function filterCourses(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tag') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || title.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 节课程';
+    var empty = document.getElementById('emptyCard');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'card empty';
+        empty.id = 'emptyCard';
+        empty.textContent = '没有找到匹配的课程，换个关键词或切换舞种标签试试。';
+        document.getElementById('courseGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      filterCourses();
+    });
+  });
+  searchInput.addEventListener('input', filterCourses);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var numEl = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var ctaForm = document.getElementById('ctaForm');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，本周课程清单已发送至你的邮箱');
+    ctaForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日月俱乐部舞蹈在线看",
+  "url": "https://www.riyue-dance-online.example/",
+  "description": "日月俱乐部舞蹈在线看，聚合高清晰度教学视频与零基础入门课程，覆盖流行舞、爵士舞、国风舞等热门舞种。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "日月俱乐部舞蹈在线看",
+    "logo": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=200&q=60"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.riyue-dance-online.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
